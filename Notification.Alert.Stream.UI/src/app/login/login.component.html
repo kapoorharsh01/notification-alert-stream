@@ -1,0 +1,53 @@
+<div class="login-wrapper">
+  <div class="login-box ecommerce">
+    <div class="card">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Login to your account</p>
+      <form #loginForm="ngForm" (ngSubmit)="login()">
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            [(ngModel)]="loginData.email"
+            required
+            email
+            maxlength="30"
+            placeholder="Enter your email"
+          />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            [(ngModel)]="loginData.password"
+            required
+            maxlength="30"
+            placeholder="Enter your password"
+          />
+        </div>
+        <button type="submit" [disabled]="loginForm.invalid">Login</button>
+      </form>
+      <div class="link">
+        Don't have an account? <a routerLink="/signup">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 
+1. Accessibility (Most Important)
+Screen readers for visually impaired users will announce the label text when the input is focused. Without the for attribute linking them, screen readers may not know what the input field is for.
+
+2. Click Convenience
+When a label is properly linked to an input:
+
+Clicking the label text focuses the input (try it - click "Email address" and the input will focus)
+For checkboxes/radio buttons, clicking the label will check/uncheck them
+This gives users a bigger clickable area, which is especially helpful on mobile devices 
+
+The id should be unique on the page, while name is what gets sent to the server.
+-->

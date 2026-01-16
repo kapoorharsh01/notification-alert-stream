@@ -1,0 +1,31 @@
+<div class="dashboard-wrapper">
+  
+  <div class="dashboard-preview ecommerce-dashboard">
+    <div class="header">
+      <h2>Dashboard</h2>
+      <button class="logout-btn"(click)="logout()">Logout</button>
+    </div>
+
+    <div class="notification-card">
+      <h3>📬 Notifications</h3>
+      <div class="notification-content">
+        {{notification}}
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value">1.2K</div>
+        <div class="stat-label">Orders</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">$45K</div>
+        <div class="stat-label">Revenue</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">89%</div>
+        <div class="stat-label">Growth</div>
+      </div>
+    </div>
+  </div>
+</div>
